@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<title>IUOE Local 564 – DuPont Contract</title>
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAA">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0a1628;
+  --navy2:#0d1e38;
+  --navy3:#112244;
+  --gold:#c9a84c;
+  --gold2:#e8c96d;
+  --white:#f0e8d8;
+  --gray:#8899aa;
+  --highlight:#ffe066;
+}
+body{background:var(--navy);color:var(--white);font-family:'Source Serif 4',serif;min-height:100vh}
+
+/* HEADER */
+header{
+  position:sticky;top:0;z-index:100;
+  background:linear-gradient(180deg,#050e1c 0%,var(--navy) 100%);
+  border-bottom:2px solid var(--gold);
+  padding:10px 16px 8px;
+}
+.header-top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.logo-circle{
+  width:52px;height:52px;border-radius:50%;
+  border:2px solid var(--gold);
+  background:#fff;
+  overflow:hidden;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+}
+.logo-circle img{width:100%;height:100%;object-fit:cover}
+.header-text{flex:1}
+.header-text h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:1.35rem;letter-spacing:2px;
+  color:var(--gold);line-height:1.1;
+}
+.header-text p{font-family:'JetBrains Mono',monospace;font-size:0.6rem;color:var(--gray);letter-spacing:1px;text-transform:uppercase;margin-top:2px}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:100%;padding:9px 40px 9px 14px;
+  background:var(--navy3);border:1.5px solid #2a3a55;
+  border-radius:8px;color:var(--white);
+  font-family:'Source Serif 4',serif;font-size:0.92rem;
+  outline:none;transition:border .2s;
+}
+.search-wrap input:focus{border-color:var(--gold)}
+.search-wrap input::placeholder{color:var(--gray)}
+.search-icon{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--gray);font-size:1rem;pointer-events:none}
+.result-count{font-family:'JetBrains Mono',monospace;font-size:0.65rem;color:var(--gray);text-align:right;margin-top:3px;min-height:14px}
+
+/* QUICK TOPICS */
+.topics-scroll{
+  overflow-x:auto;white-space:nowrap;
+  padding:8px 16px;
+  background:var(--navy2);border-bottom:1px solid #1e2e45;
+  scrollbar-width:none;
+}
+.topics-scroll::-webkit-scrollbar{display:none}
+.topic-btn{
+  display:inline-block;margin-right:8px;
+  padding:5px 13px;border-radius:20px;
+  font-family:'JetBrains Mono',monospace;font-size:0.7rem;letter-spacing:.5px;
+  background:var(--navy3);border:1px solid #2a3a55;
+  color:var(--gray);cursor:pointer;transition:all .2s;white-space:nowrap;
+}
+.topic-btn:hover,.topic-btn.active{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:600}
+
+/* MAIN */
+main{padding:14px 14px 40px;max-width:700px;margin:0 auto}
+
+/* PREAMBLE CARD */
+.preamble-card{
+  background:var(--navy2);border:1.5px solid var(--gold);border-radius:12px;
+  padding:16px 18px;margin-bottom:16px;
+}
+.preamble-card h2{
+  font-family:'Bebas Neue',sans-serif;font-size:1.1rem;
+  color:var(--gold);letter-spacing:2px;margin-bottom:8px;
+}
+.preamble-card p{font-size:0.82rem;line-height:1.6;color:#c8d4e0}
+.contract-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.meta-badge{
+  font-family:'JetBrains Mono',monospace;font-size:0.65rem;
+  background:var(--navy3);border:1px solid var(--gold);
+  color:var(--gold);padding:4px 10px;border-radius:5px;letter-spacing:.5px;
+}
+
+/* ARTICLE CARDS */
+.article-card{
+  background:var(--navy2);border:1px solid #1e2e45;
+  border-radius:10px;margin-bottom:10px;overflow:hidden;
+  transition:border-color .2s;
+}
+.article-card:hover{border-color:#2a3a55}
+.article-card.has-match{border-color:var(--gold)!important}
+.article-header{
+  display:flex;align-items:center;gap:10px;
+  padding:12px 14px;cursor:pointer;
+  background:transparent;width:100%;border:none;text-align:left;
+}
+.article-badge{
+  font-family:'JetBrains Mono',monospace;font-size:0.6rem;
+  background:var(--gold);color:var(--navy);
+  padding:3px 8px;border-radius:4px;letter-spacing:.5px;
+  white-space:nowrap;font-weight:600;flex-shrink:0;
+}
+.article-title{
+  font-family:'Bebas Neue',sans-serif;font-size:1rem;
+  color:var(--white);letter-spacing:1px;flex:1;
+}
+.chevron{color:var(--gold);font-size:0.9rem;transition:transform .25s;flex-shrink:0}
+.chevron.open{transform:rotate(180deg)}
+.article-body{
+  padding:0 14px;max-height:0;overflow:hidden;
+  transition:max-height .3s ease,padding .3s;
+}
+.article-body.open{max-height:6000px;padding:0 14px 14px}
+.section-block{margin-bottom:12px}
+.section-label{
+  font-family:'JetBrains Mono',monospace;font-size:0.65rem;
+  color:var(--gold2);letter-spacing:1px;text-transform:uppercase;margin-bottom:4px;
+}
+.section-text{font-size:0.83rem;line-height:1.65;color:#c8d4e0}
+.section-text p{margin-bottom:6px}
+.section-text ul{margin-left:18px;margin-bottom:6px}
+.section-text li{margin-bottom:3px}
+mark{background:var(--highlight);color:#111;border-radius:2px;padding:0 1px}
+
+/* NO RESULTS */
+.no-results{text-align:center;padding:40px 20px;color:var(--gray);font-family:'JetBrains Mono',monospace;font-size:0.8rem}
+
+/* FOOTER */
+footer{
+  text-align:center;padding:16px;
+  font-family:'JetBrains Mono',monospace;font-size:0.62rem;
+  color:var(--gray);border-top:1px solid #1e2e45;letter-spacing:.5px;
+  line-height:1.6;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="logo-circle">
+      <!-- IUOE Local 564 Logo as inline SVG approximation using the uploaded image -->
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="52" height="52">
+        <circle cx="50" cy="50" r="50" fill="#cc0000"/>
+        <circle cx="50" cy="50" r="44" fill="white"/>
+        <circle cx="50" cy="50" r="38" fill="#cc0000"/>
+        <circle cx="50" cy="50" r="32" fill="white"/>
+        <!-- Texas shape simplified -->
+        <polygon points="30,28 55,25 70,35 68,50 60,58 55,72 45,72 40,62 28,55 25,42" fill="#003087"/>
+        <polygon points="55,25 70,35 68,50 60,58 55,72 50,72 52,50 58,38 55,25" fill="#cc0000"/>
+        <!-- Star -->
+        <polygon points="38,46 40,40 42,46 48,46 43,50 45,56 40,52 35,56 37,50 32,46" fill="white"/>
+        <!-- 564 text -->
+        <text x="56" y="48" font-family="Arial Black" font-size="8" fill="white" font-weight="bold">564</text>
+        <!-- Outer ring text -->
+        <path id="topArc" d="M 15,50 A 35,35 0 0,1 85,50" fill="none"/>
+        <text font-family="Arial" font-size="5" fill="#003087" font-weight="bold">
+          <textPath href="#topArc">INTERNATIONAL UNION OF OPERATING ENGINEERS</textPath>
+        </text>
+        <path id="botArc" d="M 18,55 A 32,32 0 0,0 82,55" fill="none"/>
+        <text font-family="Arial" font-size="5" fill="white" font-weight="bold">
+          <textPath href="#botArc">· LABOR OMNIA VINCIT ·</textPath>
+        </text>
+      </svg>
+    </div>
+    <div class="header-text">
+      <h1>IUOE Local 564</h1>
+      <p>DuPont Specialty Products USA, LLC · Bayport Kapton® Plant</p>
+    </div>
+  </div>
+  <div class="search-wrap">
+    <input type="text" id="searchInput" placeholder="Search contract…" autocomplete="off" autocorrect="off" spellcheck="false">
+    <span class="search-icon">🔍</span>
+  </div>
+  <div class="result-count" id="resultCount"></div>
+</header>
+
+<div class="topics-scroll" id="topicsBar">
+  <button class="topic-btn" onclick="topicSearch('wages')">Wages</button>
+  <button class="topic-btn" onclick="topicSearch('overtime')">Overtime</button>
+  <button class="topic-btn" onclick="topicSearch('vacation')">Vacation</button>
+  <button class="topic-btn" onclick="topicSearch('holiday')">Holiday</button>
+  <button class="topic-btn" onclick="topicSearch('grievance')">Grievance</button>
+  <button class="topic-btn" onclick="topicSearch('seniority')">Seniority</button>
+  <button class="topic-btn" onclick="topicSearch('discipline')">Discipline</button>
+  <button class="topic-btn" onclick="topicSearch('safety')">Safety</button>
+  <button class="topic-btn" onclick="topicSearch('training')">Training</button>
+  <button class="topic-btn" onclick="topicSearch('arbitration')">Arbitration</button>
+  <button class="topic-btn" onclick="topicSearch('shift')">Shift Schedule</button>
+  <button class="topic-btn" onclick="topicSearch('union')">Union Rights</button>
+  <button class="topic-btn" onclick="topicSearch('probation')">Probation</button>
+  <button class="topic-btn" onclick="topicSearch('jury')">Jury Duty</button>
+</div>
+
+<main id="mainContent">
+
+  <div class="preamble-card">
+    <h2>Preamble</h2>
+    <p>Effective this 26th day of April, 2024, DuPont Specialty Products USA, LLC, on behalf of its Bayport Kapton® Plant located in Pasadena, Texas (hereinafter referred to as the COMPANY) and the International Union of Operating Engineers, Local 564, located in Richwood, Texas (herein referred to as the UNION), acting for and on behalf of those employees who are included within the unit appropriate for collective bargaining purposes as herein set forth, in consideration of the mutual covenants herein contained have agreed and do agree as follows:</p>
+    <div class="contract-meta">
+      <span class="meta-badge">Effective: April 26, 2024</span>
+      <span class="meta-badge">Expires: April 30, 2027</span>
+      <span class="meta-badge">Bayport Kapton® Plant · Pasadena, TX</span>
+      <span class="meta-badge">IUOE Local 564</span>
+    </div>
+  </div>
+
+  <div id="articlesContainer"></div>
+  <div class="no-results" id="noResults" style="display:none">No matching sections found. Try a different search term.</div>
+
+</main>
+
+<footer>
+  This document is for IUOE Local 564 members only. Unauthorized distribution is prohibited.<br>
+  IUOE Local 564 · Labor Omnia Vincit · DuPont Specialty Products USA, LLC · Bayport Kapton® Plant
+</footer>
+
+<script>
+const articles = [
+  {
+    id:"art1", badge:"Article 1", title:"Definitions",
+    keywords:["definition","company","plant","union","employee"],
+    sections:[
+      {label:"Company", text:`The term "Company" shall mean DuPont Specialty Products USA, LLC, or its agents employed at the facility located at 9701 Bayport Bld., Pasadena, Texas.`},
+      {label:"Plant", text:`The term "Plant" shall mean the Bayport manufacturing facility at 9701 Bayport Blvd., in Pasadena, Texas.`},
+      {label:"Union", text:`The term "Union" shall mean the bargaining unit at the DuPont manufacturing facility located at 9701 Bayport Blvd., in Pasadena, Texas, which is a subset of the Local 564 of the International Union of Operating Engineers.`},
+      {label:"Employee / Employees", text:`The term "Employee" or "Employees" shall mean any or all those persons represented by the Local 564 of the International Union of Operating Engineers and holding hourly wage positions in Operations, Lab and Maintenance roles at the facility located at 9701 Bayport Blvd., Pasadena, Texas, owned and operated by DuPont Specialty Products USA, LLC.<br><br>Excluded from this definition are all other clerical and administrative employees, research and development technicians, security officers, all other employees and contract workers employed by incorporated organizations other than DuPont Specialty Products USA, LLC, and/or affiliates. Employees working as relief supervisors or supervisors in training, and all supervisory employees set forth in said case with authority to hire, promote, discharge, discipline, or otherwise effect changes in status of employees or effectively recommend such action.`}
+    ]
+  },
+  {
+    id:"art2", badge:"Article 2", title:"Union Recognition and Scope",
+    keywords:["recognition","scope","discrimination","coercion","nlrb","bargaining"],
+    sections:[
+      {label:"Section 2.1 – Recognition", text:`The UNION has been and is recognized as the exclusive bargaining agency for the employees at the Plant as set forth in Article 1 of this Agreement for the purpose of collective bargaining with respect to pay, wages, hours of work, and other conditions of employment as defined in NLRB case No. 16-RC-237565.`},
+      {label:"Section 2.2 – No Discrimination", text:`There shall be no discrimination, coercion, interference or restraint by the Company or the Union or by any of their agents against any employee because of membership or non-membership in the Union. The Union may solicit for Union membership during the new hire orientation period and/or provide the employee with the collective bargaining agreement (CBA) and membership application.`},
+      {label:"Section 2.3 – No Agreement with Employees", text:`The Company agrees not to enter into any agreement or contract with employees covered by this Agreement, individually or collectively, which in any way conflicts with the terms and provisions of this Agreement.`}
+    ]
+  },
+  {
+    id:"art3", badge:"Article 3", title:"Management Rights",
+    keywords:["management","rights","hire","promote","discipline","subcontract","layoff","transfer"],
+    sections:[
+      {label:"Management Rights – General", text:`The Company retains the exclusive right to manage the business, to direct, control and schedule its operations and work force and to make decisions affecting the business, whether or not specifically mentioned herein and whether or not heretofore exercised, except as specifically limited by the express terms of this Agreement. Such prerogatives shall include, but not be limited to the sole and exclusive rights to:`},
+      {label:"Management Rights – Enumerated", text:`<ul>
+<li>a. Hire, promote, demote, lay off, assign, transfer, suspend, discharge, and discipline employees for just cause;</li>
+<li>b. Determine the headcount for all areas of operations;</li>
+<li>c. Direct and schedule the work force and work locations of employees;</li>
+<li>d. Determine the location and type of operations;</li>
+<li>e. Install and remove equipment;</li>
+<li>f. Determine and authorize when overtime shall be worked;</li>
+<li>g. Transfer, relocate, or discontinue the operation of the business by sale or otherwise, in whole or in part at any time;</li>
+<li>h. Determine the methods, procedures, materials, and operations to be utilized or discontinue their performance;</li>
+<li>i. Extend, maintain, or curtail or terminate all or any part of the employers' operations, programs and facilities;</li>
+<li>j. Determine the work duties and responsibilities of employees;</li>
+<li>k. Determine, revise, or discontinue jobs, job content;</li>
+<li>l. Establish productivity standards, quality standards, and quotas;</li>
+<li>m. Create, promulgate, post and enforce reasonable rules and regulations governing the conduct and acts of employees;</li>
+<li>n. Determine, within reason, employee qualifications and evaluate competency to maintain the efficiency of operations;</li>
+<li>o. Select and determine the contracts for the business;</li>
+<li>p. Select supervisory employees;</li>
+<li>q. Train employees;</li>
+<li>r. Introduce new or improved methods or facilities regardless of whether the same cause a reduction in the working force;</li>
+<li>s. Establish, change, combine or abolish job classifications;</li>
+<li>t. Transfer employees either permanently within programs and/or job classifications;</li>
+<li>u. Subcontract any work so long as the contracting does not result in a layoff of bargaining unit employee(s);</li>
+<li>v. Use the services of auxiliary, on-call, or temporary employees;</li>
+<li>w. Carry out, in addition, the ordinary and customary functions of management, all without hindrance or interference by the Union except as specifically abridged, altered or modified by the express terms of this Agreement.</li>
+</ul>`},
+      {label:"Supervisory Selection", text:`The selection of supervisory personnel shall be the sole responsibility of the Company and shall not be subject to the grievance and arbitrations provisions of this Agreement.`},
+      {label:"Non-Exclusive Rights", text:`The foregoing statements of the rights of management of Company functions are not all-inclusive but indicate the type of matters or rights which belong to and are inherent in management and shall not be construed in any way to exclude other Company functions not specifically enumerated.`},
+      {label:"Retained Rights", text:`All the rights, powers, discretion, authority and prerogatives possessed by the Company prior to the execution of this Agreement, whether exercised or not, are retained by and are to remain exclusively with the Company and may be exercised without prior notice to and consultation with the Union, except those specifically abridged or modified by the express terms of this Agreement and any supplementary Agreement that may hereinafter be made.`},
+      {label:"Arbitration Limitation", text:`It is understood and agreed that the management rights specified herein, except those rights expressed abridged or limited by a specific provision of this Agreement, may not be impaired or limited by arbitration or an arbitrator, or by any other means except by mutual written agreement of the parties.`},
+      {label:"Non-Waiver", text:`The exercise or non-exercise of rights hereby retained by the Company shall not be deemed to waive such rights or the right to exercise them in some other way in the future.`},
+      {label:"Meet and Discuss", text:`The Company agrees to meet and discuss material changes in working conditions with the Union prior to implementation. All such rules, policies and procedures shall be observed by the Employees.`}
+    ]
+  },
+  {
+    id:"art4", badge:"Article 4", title:"Seniority",
+    keywords:["seniority","layoff","reduction","force","continuous service"],
+    sections:[
+      {label:"Section 4.1 – Seniority Defined", text:`Seniority is defined as an employee's length of continuous service at the Bayport Plant. The Company will maintain an updated seniority list.<br><br>An employee will obtain seniority after one (1) year of employment. Seniority date will reflect the continuous service date of employment.<br><br>An employee shall lose seniority if:<ul><li>The employment relationship is terminated.</li><li>Is laid off for a period of more than nine (9) months.</li></ul>`},
+      {label:"Section 4.2 – Reduction in Force", text:`In the event of a reduction in force, all technicians will be considered as one seniority list. In a reduction in force, the following factors shall be considered by the Company:<ul><li>1. Seniority</li><li>2. Ability (Skill, Knowledge, Qualifications, and Training)</li></ul>The Company shall provide the Union with a written explanation of its use of seniority and ability in a reduction in force. Where technicians are determined by Management to have equal ability, the reduction in force will occur based on reverse seniority within that group (those with the least seniority shall be laid off first). The Union may not challenge Management's ability determination absent a showing of arbitrary or unreasonable decision-making.`}
+    ]
+  },
+  {
+    id:"art5", badge:"Article 5", title:"Payroll Deduction Union Dues",
+    keywords:["dues","payroll","deduction","initiation","financial secretary"],
+    sections:[
+      {label:"Section 5.1 – Deduction Authorization", text:`Upon receipt of a signed authorization in the form designated herein, properly executed by a bargaining unit employee covered by this Agreement, the Company agrees to deduct from such employee's pay any Union initiation fee and/or Union dues, owed by such employee to The Union, during the period specified in said authorization. Said deduction and/or deductions shall be forwarded by the Company to the Financial Secretary of the Union on or before the twentieth (20th) day of the month following the pay period in which said deduction and/or deductions are made.`},
+      {label:"Section 5.2 – Authorization Form", text:`The form for authorization of initiation fee and/or dues shall be as follows:<br><br><em>"I, _____________, a member of Local Union No. 564, International Union of Operating Engineers, hereby assign to said Local Union the regular monthly membership dues of said Union. In addition to monthly membership dues I hereby assign to the above-named Union a total of $_____________ for one month for initiation fee.</em><br><br><em>I hereby authorize my employer after receiving this assignment to make these deductions and remit same to the Financial Secretary of Said Local Union. This assignment and authorization shall become effective as of the date it is executed and shall be irrevocable for the period of one (1) year or until the termination of the current collective bargaining agreement between the Company and the Union, whichever occurs earlier and this assignment and authorization shall be automatically renewed and shall be irrevocable for successive periods of one (1) year each or for the period of each succeeding applicable collective bargaining agreement between the Company and Union, whichever period shall be shorter, unless written notice is given by me to the Company and the Union during the thirty (30) day period prior to the expiration of each period of one (1) year, or of each applicable collective bargaining agreement, whichever occurs earlier.</em><br><br>(Date) &nbsp;&nbsp; (Signature of Employee)"<br><br>`},
+      {label:"Section 5.3 – Non-Bargaining Unit Exception", text:`No payroll deduction under this Article shall be made from the pay of any Union member employee who is permanently assigned to work which is not within the bargaining unit.`}
+    ]
+  },
+  {
+    id:"art6", badge:"Article 6", title:"Probationary Period",
+    keywords:["probationary","probation","new employee","discharge","one year"],
+    sections:[
+      {label:"Section 6.1 – Probationary Period", text:`Each new employee will serve a probationary period of one (1) year, beginning on the date of hire. The Company and the Union will discuss the extension of any probationary period.`},
+      {label:"Section 6.2 – Discharge During Probation", text:`During the probationary period, the Company will have the right to discharge or discipline an employee for just cause. The Union shall have the right to file a grievance on behalf of probationary employees; however, there is no recourse to the arbitration provisions of this Agreement.`}
+    ]
+  },
+  {
+    id:"art7", badge:"Article 7", title:"Wages",
+    keywords:["wages","pay","rate","lpd","stip","shift premium","starting","top pay","g-rate","timecard"],
+    sections:[
+      {label:"Section 7.1 – Local Pay Determination (LPD)", text:`Employees are eligible to participate in the Company's annual Local Pay Determination (LPD) compensation process. Any LPD wage adjustment will be applied under the same terms and conditions as apply to other similarly situated employees at DuPont. The increase will take effect March 1st.`},
+      {label:"Section 7.2 – Short-Term Incentive Plan (STIP)", text:`Employees are eligible to participate in the Company's Short-Term Incentive Program (STIP) under the same terms and conditions as apply to other similarly situated DuPont employees.`},
+      {label:"Section 7.3 – Shift Premium", text:`A shift premium in the amount of $2.00 per hour will be paid to shift workers for hours worked between the hours of 3 P.M. and 7 A.M.`},
+      {label:"Section 7.4 – Starting Pay", text:`The starting rate for technicians will be G-rate, currently $39.44 per hour beginning May 1, 2024. The starting rate shall increase accordingly with any LPD wage adjustment.`},
+      {label:"Section 7.5 – Top Pay Level", text:`Technicians will receive top technician pay rate upon successful achievement of OP1 status in two VAPs.`},
+      {label:"Section 7.6 – Timecard Training", text:`The Company will make training on the timecard system available to employees.`}
+    ]
+  },
+  {
+    id:"art8", badge:"Article 8", title:"Hours of Work",
+    keywords:["hours","schedule","shift","vacation scheduling","alternate schedule","rotating","8-hour","12-hour","overtime eligibility"],
+    sections:[
+      {label:"Section 8.1 – Work Schedules", text:`The Company has the right to establish and modify work schedules and shift designations based on changing business needs and demands. The Company agrees to discuss with the Union prior to implementing or substantially modifying work schedules and/or shifts, including but not limited to any changes made pursuant to Section 2, should the start/end time or length of the shift be modified by two (2) or more hours.`},
+      {label:"Section 8.2 – Shift Schedules", text:`Separate from and without limiting Section 1 above, proposed shift schedules shall be issued by December 1 of the prior year. The proposed annual production schedule, including maintenance shutdown periods, will be provided to employees prior to vacation scheduling. A vacation scheduling booklet shall be issued by December 1 of the preceding year.`},
+      {label:"Section 8.3 – Vacation Scheduling", text:`Management will permit a reasonable but limited number of personnel on vacation based on the operating considerations. Vacation scheduling will normally be completed in December of the preceding year. The number of employees who will be permitted to take vacations simultaneously will be determined by the Company and is subject to change to meet operating conditions and work requirements.`},
+      {label:"Section 8.4 – Eligibility Towards OT", text:`All non-working Vacation and Holiday hours are included in determining eligibility for overtime over 40 hours worked per week.`},
+      {label:"Section 8.5 – Alternate Schedule", text:`In the event the Company implements an alternate schedule, the Company agrees to confer with the Union ten (10) days prior to the schedule change, with the exception of emergencies (equipment breakdown, natural emergencies such as fire, etc.) for the purpose of considering the Union's input in the development of the alternate schedule and potential impact to bargaining unit employees. The Company will provide the following information to the Union prior to the meeting: Start date of the schedule change, reason for the schedule change, approximate return date to the normal schedule.`},
+      {label:"Section 8.6 – 12-Hour Rotating Shift", text:`Subject to and without limiting Section 1 above, the normal schedule for rotating 12-hour shift work is the schedule shown in Exhibit A, "Rotating Schedule". The names of employees assigned to rotating shift work will be published showing shift rotation and days off.`},
+      {label:"Section 8.6 – Eight (8) Hour Day Shift Schedule", text:`Subject to and without limiting Section 1 above, the eight (8) hour day shift schedule shall consist of a Monday through Friday work week with core hours determined by Management.`},
+      {label:"Section 8.6 – 12-Hour Day Rotating Finishing Schedule (6:00am–6:00pm)", text:`<strong>E SHIFT:</strong> D D D D O O O &nbsp; O O D D D O O &nbsp; D D D D O O O &nbsp; O O D D D O O<br><strong>F SHIFT:</strong> O O D D D O O &nbsp; D D D D O O O &nbsp; O O O D D D O O &nbsp; D &nbsp; D D D D O O O<br><br>(D = Day worked, O = Day off)`}
+    ]
+  },
+  {
+    id:"art8b", badge:"Exhibit A", title:"Rotating Schedule",
+    keywords:["rotating schedule","shift a","shift b","shift c","shift d","mid","day off"],
+    sections:[
+      {label:"Rotating Schedule – Four-Week Cycle", text:`<strong>Week I</strong><br>
+Monday: A=Day, B=Off, C=Mid, D=Off<br>
+Tuesday: A=Day, B=Mid, C=Off, D=Off<br>
+Wednesday: A=Day, B=Mid, C=Off, D=Off<br>
+Thursday: A=Day, B=Mid, C=Off, D=Off<br>
+Friday: A=Off, B=Off, C=Day, D=Mid<br>
+Saturday: A=Off, B=Off, C=Day, D=Mid<br>
+Sunday: A=Off, B=Off, C=Day, D=Mid<br><br>
+<strong>Week II</strong><br>
+Monday: A=Off, B=Day, C=Off, D=Mid<br>
+Tuesday: A=Off, B=Day, C=Mid, D=Off<br>
+Wednesday: A=Off, B=Day, C=Mid, D=Off<br>
+Thursday: A=Off, B=Day, C=Mid, D=Off<br>
+Friday: A=Mid, B=Off, C=Off, D=Day<br>
+Saturday: A=Mid, B=Off, C=Off, D=Day<br>
+Sunday: A=Mid, B=Off, C=Off, D=Day<br><br>
+<strong>Week III</strong><br>
+Monday: A=Mid, B=Off, C=Day, D=Off<br>
+Tuesday: A=Off, B=Off, C=Day, D=Mid<br>
+Wednesday: A=Off, B=Off, C=Day, D=Mid<br>
+Thursday: A=Off, B=Off, C=Day, D=Mid<br>
+Friday: A=Day, B=Mid, C=Off, D=Off<br>
+Saturday: A=Day, B=Mid, C=Off, D=Off<br>
+Sunday: A=Day, B=Mid, C=Off, D=Off<br><br>
+<strong>Week IV</strong><br>
+Monday: A=Off, B=Mid, C=Off, D=Day<br>
+Tuesday: A=Mid, B=Off, C=Off, D=Day<br>
+Wednesday: A=Mid, B=Off, C=Off, D=Day<br>
+Thursday: A=Mid, B=Off, C=Off, D=Day<br>
+Friday: A=Off, B=Day, C=Mid, D=Off<br>
+Saturday: A=Off, B=Day, C=Mid, D=Off<br>
+Sunday: A=Off, B=Day, C=Mid, D=Off`}
+    ]
+  },
+  {
+    id:"art9", badge:"Article 9", title:"Job Movement",
+    keywords:["job","bid","transfer","movement","posting","assignment","bid card","new hire bidding"],
+    sections:[
+      {label:"Section 9.1 – Right of Assignment", text:`Management retains the right of assignment and will determine the number of job openings to be filled and the skills and qualifications required for the job. The selection of employees will be at the Company's discretion. The Company will consider assessments, qualifications, skills, performance and seniority. Upon request, the Company will provide written, reasonable explanation to the Union should the senior employee fail to be selected for the role. Posted job openings will be advertised internally at the site for ten (10) days. Eligible employees interested in the opportunity must complete a bid card before the end date of the internal posting. The successful candidate shall be notified of the bid award within twenty (20) calendar days of the bid posting end date and provided with a tentative date of transfer. The Company will notify the Union in the event a vacancy will not be immediately posted or if a bargaining unit role will be abolished.`},
+      {label:"Section 9.2 – New Hire/Probationary Bidding", text:`New hires and probationary period employees are ineligible to bid on another position for twenty-four (24) months.`},
+      {label:"Section 9.3 – Disciplinary Performance Bidding", text:`Employees on disciplinary performance probation or suspension are ineligible to participate in the bidding process.`},
+      {label:"Section 9.4 – Job Bid Award", text:`Qualified technicians will remain in their current position for a minimum of two (2) years before participating in the bidding and transfer process. This does not apply to technicians training to meet pay progression requirements.`}
+    ]
+  },
+  {
+    id:"art10", badge:"Article 10", title:"Overtime",
+    keywords:["overtime","time and a half","pyramiding","seventh day","call-in","call in","1.5x","2x","ot"],
+    sections:[
+      {label:"Section 10.1 – Overtime Pay", text:`All hours worked in excess of forty (40) hours per work week will be paid at one and one-half (1½) times the employee's regular rate of pay. Certain non-working hours, such as Vacation and Holidays, are also included in determining eligibility for overtime.`},
+      {label:"Section 10.2 – No Pyramiding", text:`Pyramiding of pay is not allowed. When more than one rate and/or allowance applies to the same hours of work, only the highest paying single rate will be paid.`},
+      {label:"Section 10.3 – Seventh Day", text:`Employees that work a minimum of four (4) hours for any seven consecutive days, will be paid at 2x straight rate of pay for all hours worked on the 7th working day.`},
+      {label:"Section 10.4 – Overtime Division", text:`Overtime work shall be divided equally among the employees within the work unit as far as it is practical to do so without reducing the efficiency of the Plant. An overtime list for qualified employees shall be maintained for all technicians to review. Overtime hours will be offered in the following order:<ul><li>1. Qualified, available OP1 employees</li><li>2. Qualified, available OP2 employees</li><li>3. Junior, qualified employee(s) forced to work the overtime hours</li></ul>`},
+      {label:"Section 10.5 – Call-In Allowance", text:`An employee who is called in to work outside of his regularly scheduled working hours with less than 8 hours' notice shall be granted a call-in incentive of three (3) hours pay at base rate. An employee shall be paid at 1.5x their base pay for hours worked outside of their scheduled shift. An employee shall be considered called in for the duration of the job when, after having left the Plant, he is notified to report back to work before his next scheduled shift.`}
+    ]
+  },
+  {
+    id:"art11", badge:"Article 11", title:"Holiday Pay",
+    keywords:["holiday","holiday pay","two times","2x","rotating shift","holiday premium"],
+    sections:[
+      {label:"Section 11.1 – Coverage", text:`Employees are covered by the Company's Holiday Policy under the same terms and conditions as apply to other similarly situated employees at DuPont.`},
+      {label:"Section 11.2 – Holiday Definition", text:`Holidays are defined as eight (8) hours.`},
+      {label:"Section 11.3 – Holiday Pay", text:`The Company designated holidays will be assigned in the time and attendance system of record at the beginning of the year. Hours worked on any holiday scheduled will be compensated at two (2) times the employee's straight time rate of pay for the hours worked plus eight (8) hours of holiday allotment pay at straight time rate of pay.`},
+      {label:"Section 11.4 – Holiday Pay Policy", text:`Rotating shift workers receive Holiday premium for the actual holiday worked in accordance with the U.S. Hourly Pay Policies.`}
+    ]
+  },
+  {
+    id:"art12", badge:"Article 12", title:"Industrial Relations Plans and Practices",
+    keywords:["benefits","disability","vacation","medical","dental","vision","life insurance","retirement","EAP","jury duty","bereavement","flexible spending","service recognition"],
+    sections:[
+      {label:"Section 12.1 – IRP&P", text:`In accordance with the Industrial Relations Plans and Practices of the Company, the Company agrees that during the term of this Agreement, it will provide the same following benefits offered to all similarly situated employees of the Company, subject to the terms, conditions, interpretations, and eligibility requirements of the applicable plans and the generally applicable premium payment requirements imposed by the Company. Nothing shall prohibit Company from modifying or terminating benefits provided such modification or termination is applicable to the Company's other employees under the same plan to govern such privileges.<br><br><ul>
+<li>Short-Term Disability Program</li>
+<li>Long-Term Disability Plan</li>
+<li>Special Benefits Plan</li>
+<li>Vacation Policy</li>
+<li>Retirement Savings Plan</li>
+<li>Medical Plan</li>
+<li>Dental Plan</li>
+<li>Vision Plan</li>
+<li>Employee Life Insurance Plan</li>
+<li>Dependent Life Insurance Plan</li>
+<li>Accidental Death Insurance Plan</li>
+<li>Contributory Group Life Insurance Plan</li>
+<li>Non-Contributory Group Life Insurance Plan</li>
+<li>Employee Assistance Program</li>
+<li>Health Care Limited Purpose Flexible Spending Account</li>
+<li>Dependent Care Flexible Spending Account</li>
+<li>Jury Duty</li>
+<li>Bereavement</li>
+</ul><br>If a conflict exists between the foregoing Plans and Practices, including their accompanying rules, regulations, and interpretations, on the one hand, and the provisions of this Agreement or any past practices between the Company and the Union, on the other, the Plans and Practices shall control.`},
+      {label:"Section 12.2 – Company Service Recognition", text:`An employee's length of service for consideration of benefits under the Company's Industrial Relations Plans and Practices shall be his adjusted service date with the Company as calculated in accordance with the Company's Service Recognition Policy.`}
+    ]
+  },
+  {
+    id:"art13", badge:"Article 13", title:"Discipline, Rules, Conduct",
+    keywords:["discipline","discharge","just cause","misconduct","termination","suspension","written","probation","30 months","safety rules","drugs","alcohol","weapons","theft","insubordination","harassment"],
+    sections:[
+      {label:"Section 13.1 – Just Cause", text:`The Company has the sole right to establish, revise, add and enforce rules and regulations governing the conduct and acts of employees. The Company will notify the Union when work rules are changed. The Company shall not discharge or suspend any employee without just cause. All contacts are individualized, confidential in nature and will not be publicized. The Union reserves the right to represent employees that are the subject of a disciplinary investigation.`},
+      {label:"Section 13.2 – Employee Expectation", text:`Employees are expected to sign, as acknowledgment and understanding, all necessary forms relating to their employment with the Company.`},
+      {label:"Section 13.3 – Serious Acts of Misconduct", text:`These rules address serious acts of misconduct contrary to the ability to maintain a safe and productive workplace. The actions and behaviors listed below will not be tolerated and will result in suspension and upon investigation, discharge, if warranted. The list of items below is non-exclusive and not intended to represent a complete list of unacceptable conduct.<ul>
+<li>a. Willful violations of safety rules, practices or policies</li>
+<li>b. Dishonesty</li>
+<li>c. Engaging in hostile, abusive, threatening or disrespectful behavior while engaged in activities on behalf of the Company, including physical or mental intimidation, threats, sexual or other forms of harassment.</li>
+<li>d. Use of abusive, threatening, provocative or inflammatory language or gestures (written or verbal).</li>
+<li>e. Receiving or attempting to receive pay under fraudulent circumstances or any other attempts to defraud the Company.</li>
+<li>f. Falsification of records, data, document, or other information including giving false or incomplete information during employment or when applying for employment, or in connection with management investigations.</li>
+<li>g. Engaging in a fight in the workplace or in an activity that could provoke fighting.</li>
+<li>h. Use of possession of weapons, ammunition, explosives or fireworks in the workplace.</li>
+<li>i. Use, possess, sale, distribute, manufacture or dispense drugs or alcohol while on duty or on corporate property except that employees may lawfully use and possess prescription and over-the-counter medications that do not contain THC or hinder the employee's ability to safely and efficiently perform his/her job duties.</li>
+<li>j. While on site property, the "presence in the body" of alcohol or drugs taken for non-medical reasons.</li>
+<li>k. Insubordination, including deliberate refusal to comply with reasonable requests or instructions.</li>
+<li>l. Absence from work without notice or authorization from supervision, unless the cause of absence prevents giving notice.</li>
+<li>m. Conduct that violates common decency or morality.</li>
+<li>n. Use of Company electronic communication resources for access to the internet, to web sites that are inconsistent with Company policies, ethics, values and/or business practices.</li>
+<li>o. Use of e-mail or other electronic communication resources in a manner that is inconsistent with Company policies, ethics, values and business practices.</li>
+<li>p. Horseplay or malicious mischief.</li>
+<li>q. Using or divulging, without permission, confidential information such as trade secrets, process know-how, personnel data, salary information, business data, etc., regardless of whether the information is taken wrongfully by the employee or merely passed on by the employee.</li>
+<li>r. Theft, unauthorized possession, removal, or attempted removal of company property or property belonging to employees, contractors, vendors or visitors.</li>
+<li>s. Sleeping on the job.</li>
+<li>t. Intentional damage to Company, employee, contractor or vendor property.</li>
+<li>u. Bringing "strike anywhere" matches on site.</li>
+<li>v. Smoking, vaping, and oral tobacco use are prohibited on site. Tobacco and artificial smoking products such as electronic and vaping devices are prohibited in any owned or leased DuPont building.</li>
+</ul>`},
+      {label:"Section 13.4 – Disciplinary Process", text:`Verbal contacts can be used to correct minor rule infractions and/or violations. The verbal contact is not considered a step of the discipline process. Employees can enter at any step of the disciplinary process, dependent upon the severity of the incident.<ul>
+<li>Written</li>
+<li>Probation</li>
+<li>Three (3) day suspension without pay</li>
+<li>Termination</li>
+</ul>`},
+      {label:"Section 13.5 – Thirty-Month Limit", text:`The Company will refrain from using discipline older than 2.5 years (30 months) for the purpose of escalation of disciplinary steps.`}
+    ]
+  },
+  {
+    id:"art14", badge:"Article 14", title:"Safety and Health",
+    keywords:["safety","health","protective","equipment","apparel"],
+    sections:[
+      {label:"Section 14.1 – Cooperation", text:`The Company shall continue to make reasonable and necessary provisions for the safety and health of its employees at the plant. All employees covered by this Agreement shall cooperate in the implementation of all such reasonable and necessary safety and health provisions.`},
+      {label:"Section 14.2 – Protective Equipment", text:`The Company will provide protective devices, protective wearing apparel and other protective equipment required to be worn or used.`}
+    ]
+  },
+  {
+    id:"art15", badge:"Article 15", title:"Personal Electronic Devices / Internet / Info Security",
+    keywords:["electronic","devices","phone","tablet","internet","computer","personal electronics","headset","mp3","gaming"],
+    sections:[
+      {label:"Article 15 – Personal Electronic Devices and Internet/Information Security", text:`Without waiving the Company's other rights to manage the business, the Company will continue to apply policies regarding the acceptable use of computer systems, data and personal electronic devices to members of the bargaining unit. Upon request, the Company will supply the Union with current copies of the policies.<br><br>Employees are required to comply with all applicable policies regarding personal electronics and computer and data systems.<br><br>Personal telephones, communication devices, personal electronic devices including tablets, headsets, MP3 players, gaming consoles, and the like, are prohibited during working time. Additionally, the use of company computer systems and internet access is limited to work-related activities.`}
+    ]
+  },
+  {
+    id:"art16", badge:"Article 16", title:"Working Conditions",
+    keywords:["awards","recognition","boots","allowance","fitness","duty","hurricane","weather","tools","uniforms","substance abuse","zero tolerance"],
+    sections:[
+      {label:"Section 16.1 – Awards and Recognition", text:`The Company agrees to maintain an Awards and Recognition program for the duration of this Agreement.`},
+      {label:"Section 16.2 – Boots Allowance", text:`The Company agrees to maintain a Boot Allowance policy for the duration of this Agreement and will pay $200 per year towards the purchase of safety boots.`},
+      {label:"Section 16.3 – Fitness for Duty", text:`Employees are expected to be able to perform the essential functions of their job assignment. All employees will be subject to fitness for duty screening if there are concerns regarding the employee's ability to perform the essential job functions when returning from a medical-related absence.<br><br>Bayport site has a zero tolerance for illicit drugs and alcohol use at work or impairment in the workplace from the use of illicit drugs or alcohol outside of work. Employees are covered by the Company's Substance Abuse Policy.<br><br>The Company will discuss options with the Union in the event employees are deemed not fit to perform the essential functions of their job. The Company will make the final decision. It is the employee's responsibility to notify management of any medications that could impair their judgement or otherwise make it unsafe to perform their job.`},
+      {label:"Section 16.4 – Hurricane / Inclement Weather", text:`The Company agrees to maintain a Weather and/or Emergency Procedure for the duration of the Agreement.`},
+      {label:"Section 16.5 – Tools Allowance", text:`The site maintains a tool allowance policy for regular/full-service employees. Each technician is provided an annual allowance of $100 toward the purchase of replacement tools. The tool allowance is only to be used for the purchase of tools for the employee. Additionally, the company will provide the opportunity up to $100 reimbursement for required tools damaged at work.`},
+      {label:"Section 16.6 – Uniforms", text:`The Company and Union agree that subsequent to ratification of the first contract, all bargaining unit employees will vote on Company provided uniforms. If the majority of employees vote to wear uniforms, then all employees must wear Company provided uniforms. If the majority of employees do not vote to wear uniforms, the Company will not provide uniforms.<br><br>If the majority of the employees vote to wear uniforms, the Company will provide uniforms subject to the following requirements:<ul>
+<li>1. Uniforms must be cleaned on a regular basis.</li>
+<li>2. Uniforms must fit properly.</li>
+<li>3. Uniforms must not be modified except to ensure proper fit.</li>
+<li>4. Uniforms must be returned to the Company at separation. The cost of uniforms not returned will be deducted from the employees' final pay.</li>
+</ul>`}
+    ]
+  },
+  {
+    id:"art17", badge:"Article 17", title:"Grievance and Arbitration",
+    keywords:["grievance","arbitration","dispute","step","settlement","fmcs","arbitrator","reinstatement","backpay","complaints","request for information"],
+    sections:[
+      {label:"Section 17.1 – Definition", text:`A grievance is defined as a dispute between the Company and the Union concerning the interpretation or application of any of the provisions of this Agreement. The cost of a maximum of two (2) non-termination grievance arbitrations, per calendar year, during the life of the Agreement, will be borne equally between the parties, as stated in Section 8 of this Article. Cases that are ruled in favor of the Union will not count towards the above number. The cost of any additional non-termination grievance arbitrations, per calendar year, during the life of the Agreement, shall be borne by the Union.`},
+      {label:"Section 17.2 – Sequence of Settlement", text:`The Union and Company agree that the terms of Article 19, No Strike/No Lockout, shall apply and an earnest effort will be made to settle such grievances in the following sequence:<br><br><strong>Step 1.</strong> The employee should take up the matter with his supervisor or designee.<br><br><strong>Step 2.</strong> Should the employee and supervisor/designee be unable to settle the dispute, the aggrieved employee together with his Union representative, shall take the matter up with the supervisor/designee within fourteen (14) calendar days of the incident causing the grievance and reduce it to writing. The written grievance must include: all available facts, evidence, specific provision(s) of the contract alleged to have been violated, the remedy sought, date of incident, signature of aggrieved employee(s). The Union will share a timely e-mail copy of all second step grievances with the Business Agent, HR Manager and area managers. The Company will include the Business Agent and all stewards on the Company's answer to the second step grievance. The supervisor/designee shall respond within fourteen (14) calendar days.<br><br><strong>Step 3.</strong> A grievance unresolved in Step 2 shall be delivered to the Labor Relations/HR Manager and Plant Manager/Designee. A grievance meeting between Management, up to two (2) Union employees/representatives, and the Union Business Agent and/or Business Manager will be held within thirty (30) days of the receipt of the grievance. After the Step 3 meeting, the Company shall respond within thirty (30) calendar days to the Union with a written response.`},
+      {label:"Section 17.3 – Complaints", text:`All such complaints must arise out of the terms or interpretation of an express provision of this Agreement. Grievances will be addressed in the time structure provided in this process unless otherwise mutually agreed upon.`},
+      {label:"Section 17.4 – Non-Precedent", text:`Unless the parties agree otherwise in writing, no settlement of any grievance will operate as a precedent or practice for any subsequent grievances. No disposition or award granted to any grievance settled under this Agreement will be made retroactive for any event or circumstances which occurred prior to the event of circumstances for which the grievance was first filed.`},
+      {label:"Section 17.5 – Submission", text:`Either party must submit to arbitration within sixty (60) days of receipt of 3rd step grievance decision.`},
+      {label:"Section 17.6 – Arbitration", text:`The party requesting arbitrations shall request final and binding arbitration from the Federal Mediation and Conciliation Service (FMCS). The parties will request a panel of seven (7) arbitrators from the FMCS. The strike of an arbitrator's name shall be alternated each time between the Company and the Union with the Company striking first for the first arbitration required for this Agreement.`},
+      {label:"Section 17.7 – Limitations", text:`The arbitrator will be governed and limited by this Agreement's provision, applicable law, and scope of the grievance. In matters relating to employee discipline and/or discharge, the arbitrator's authority will be limited to determining whether the employee engaged in prohibited behavior and whether the Company had just cause for disciplinary action. The arbitrator will have no authority to add to, subtract from, or modify any terms or provisions of this Agreement, or substitute his judgment for that of the Company and/or the Union and will confine his judgment strictly to the facts submitted in the hearing, the evidence before him and the express terms and provisions of this Agreement. The arbitrator's decision will be final and binding upon the Union, employee, and the Company, unless the arbitrator fails to comply with this Article. Any settlement or decision rendered under the procedures established under this Article preclude any further administrative or judicial relief.`},
+      {label:"Section 17.8 – Costs", text:`Subject to the limitations in Section 1, all costs incident to the arbitration, including filing costs, court reporter, the arbitrator, venue, and costs related to the arbitrator, will be borne equally by the parties.`},
+      {label:"Section 17.9 – Requests for Information", text:`All Requests for Information (RFI) supporting grievances or any other purpose shall be presented by the Union Business Manager/Agent to the Plant Manager or his designee.`},
+      {label:"Section 17.10 – Reinstatement", text:`If, in the settlement of the dispute, the arbitrator rules that an employee has been unjustly discharged and reinstated the employee with backpay, the Company shall reinstate and compensate such employee for time lost at the rate based on his earning immediately prior to discharge; provided however, such period of payment shall not exceed nine (9) calendar months. This payment will be offset by any wages earned and/or unemployment received after discharge and before reinstatement.`}
+    ]
+  },
+  {
+    id:"art18", badge:"Article 18", title:"Union Activities and Access",
+    keywords:["union","steward","bulletin board","solicitation","meeting","business agent","orientation","delegate","conference","access"],
+    sections:[
+      {label:"Section 18.1 – Union Stewards", text:`The Union shall provide a list of Shop Stewards to the Company. The number of Stewards shall be no more than three (3). Union Stewards shall be allowed forty-five (45) minutes to provide Union orientation to new hires during the new hire orientation. Shop Stewards must obtain permission from their supervisor before leaving their work assignment for purposes of handling grievances and arranging or attending meetings.`},
+      {label:"Section 18.2 – No Solicitation", text:`The Union or its agents will not solicit members, engage in organization work or any other Union activities during the working time of employees. When a steward's obligations under this Agreement can only be reasonably performed during working periods, the following shall apply:<ul>
+<li>Up to three (3) DuPont Union representatives will be paid their regularly scheduled work time for time spent at on-site meetings initiated or agreed to by Management, such as Union-Management meetings.</li>
+<li>No representative will be paid by Management for attending Union meetings where no Management member is present, nor arbitrations on behalf of the Union.</li>
+<li>DuPont Union representatives shall return to their work assignment upon adjournment of on-site meetings initiated or agreed to by Management.</li>
+<li>DuPont Union representatives, as designated by the Union, will be paid their regularly scheduled work time up to three (3) hours total per week, collectively, for time spent handling grievances on-site, including investigation of grievance issues.</li>
+<li>Up to two (2) DuPont Union representatives, as designated by the Union, will be paid his regularly scheduled work time up to forty (40) hours per week while representing the Union membership in collective bargaining agreement negotiations where Management attends.</li>
+</ul>The Company shall allow time off from work, subject to operational requirements and availability, excused without pay, for one (1) employee steward to serve as a Union delegate to Union conferences or functions provided all request for time off are given in writing to the Company no less than ten (10) calendar days in advance of the leave. This excused time off without pay may be utilized up to two (2) times per year and must not exceed nine (9) days in aggregate. All stewards shall be excused from work each year for one (1) day, without pay or paid using vacation or personal holiday, for the purpose of stewards' training.`},
+      {label:"Section 18.3 – Bulletin Board", text:`The Company will furnish a bulletin board of suitable size in a designated area for the posting of notices to employees. The Company will also allow union communication via electronic communications.<br><br>Such notices shall be limited to:<ul>
+<li>A) Notices of Union charitable, recreational and social affairs</li>
+<li>B) Notices of Union elections, appointments, and results of Union elections</li>
+<li>C) Notices of Union meetings</li>
+<li>D) Such other notices as are mutually agreed upon</li>
+</ul>These notices and postings must comply with DuPont Core Values as determined by the Company.`},
+      {label:"Section 18.4 – Union Official Visits", text:`The Union must notify the Company in advance when any Union official not located on Company property requests a visit for the purpose of adjusting disputes and/or the handling of grievances. Any other visit from a Union official who is not located on the property will need approval by the Plant Manager or his/her designee in advance. The Union official must comply with all Plant rules and must be escorted by a member of management.`}
+    ]
+  },
+  {
+    id:"art19", badge:"Article 19", title:"No Strike / No Lockout",
+    keywords:["strike","lockout","work stoppage","picketing","boycott","slowdown","sympathy strike"],
+    sections:[
+      {label:"Section 19.1 – No Strike", text:`During collective bargaining periods and during the term of this Agreement, there will be no strike, work stoppage, picketing, honoring of any picket line whatsoever, work slowdown, sympathy strike, deliberate withholding of production, boycott (primary or secondary), hand billing or any other form of economic pressure directed against the Company of any of its services on the part of the Union, its members, or any individual covered by this Agreement.`},
+      {label:"Section 19.2 – No Lockout", text:`The Company agrees not to lock out any bargaining unit employees during the term of this Agreement and/or during collective bargaining periods.`},
+      {label:"Section 19.3 – Violation of Article", text:`Any employee engaging in any activity in violation of this Article shall be subject to disciplinary action up to and including discharge.`}
+    ]
+  },
+  {
+    id:"art20", badge:"Article 20", title:"Complete Agreement",
+    keywords:["complete agreement","governing","legislative","past practices","full force","effect","invalid"],
+    sections:[
+      {label:"Section 20.1 – Full Force and Effect", text:`If any state or federal legislation, court decision or government regulation invalidates any article or section of this Agreement, all other articles and sections not invalidated will remain in full force and effect.`},
+      {label:"Section 20.2 – Governing Agreement", text:`The Company and Union agree that the relations between them will be governed by this Agreement. Modifications to this Agreement will not control unless reduced to writing and executed by the Company and the Union.`},
+      {label:"Section 20.3 – Legislative Enactment", text:`In the event that any decision, legislative enactment or statue shall have the effect of invalidating or voiding any provision of this Agreement, the parties hereto shall meet solely for the purpose of negotiating with respect to the matter covered by the provision which may have been so declared invalid or void.`},
+      {label:"Section 20.4 – Past Practices", text:`It is the intent and purpose of the parties that this agreement supersedes all previous practices, oral or written between the parties and constitutes the entire agreement between the Company and the union. For the duration of this Agreement, all past practices that have not been incorporated herein are nullified. Any binding past practice between the parties, in order to be recognized as such, must be in writing and signed by both parties.`}
+    ]
+  },
+  {
+    id:"art21", badge:"Article 21", title:"Life of Agreement",
+    keywords:["term","life","agreement","expiration","sixty day","notice","anniversary","modify","2027"],
+    sections:[
+      {label:"Section 21.1 – Term of Agreement", text:`This Agreement shall continue in full force and effect until April 30, 2027 and from year to year thereafter unless, at least sixty (60) calendar days prior to any expiration date, either party notifies the other in writing of its desire to terminate this Agreement in which event the Agreement shall terminate on the expiration date of the contract term in which the notice is given.`},
+      {label:"Section 21.2 – Sixty-Day Notice", text:`If either party desires to modify or change this Agreement at any anniversary date, it shall, at least sixty (60) calendar days prior to such date, give notice in writing of the desire to modify or change. If notice to modify or change is thus given by either party, the Agreement shall be deemed to have been opened for bargaining on any or all provisions or on any new provision. In the event such request is made, and the parties fail to conclude negotiations prior to the anniversary date hereof, this Agreement shall continue in full force and effect for one (1) additional year.`}
+    ]
+  },
+  {
+    id:"appA", badge:"Appendix A", title:"Training Expectations",
+    keywords:["training","vap","op1","op2","qualifications","schedule","trainee","seniority","grandfathered"],
+    sections:[
+      {label:"Appendix A – Training Expectations", text:`Consistent with the Company's dedication to continuous improvement, Bayport will require the workforce to become fully qualified and maintain full qualifications in three areas (VAPs). Technicians will reach top level pay upon completion of OP1 level in two VAPs.<br><br>DuPont shall provide a training schedule for bargaining unit employees. The selection of trainee assignments shall prioritize technicians by the seniority of non-grandfathered employees.<br><br>Training activities are intended to consist of assigned twelve (12) hour shifts. Management will communicate with employees in advance of being scheduled to train in one of the five (5) VAPs.<br><br>DuPont shall take employees' second VAP request into consideration. Management will determine the area subject to business needs. Sliding bargaining unit employees does not constitute scheduled training. If employees are not granted sufficient training time, it shall be considered no fault of the employee and will not count towards the overall time for that level.<br><br>All training hours or hours worked to maintain qualifications shall be tracked by the Company and made accessible to the employees.`}
+    ]
+  },
+  {
+    id:"appB", badge:"Appendix B", title:"Jury Duty",
+    keywords:["jury","jury duty","court","summons","12-hour","8-hour","day shift","night shift","dismissed"],
+    sections:[
+      {label:"Appendix B – Jury Duty", text:`All bargaining unit employees adhere to the Company's Jury Duty policy, as expressed in Article 12. To the extent the Company's Jury Duty policy expressly does not apply to Bayport's 12-hour and 8-hour employees, Bayport Site Policy will provide the following process for 12-hour and 8-hour employees. For the avoidance of doubt, if there is any inconsistency between the Company's Jury Duty policy and this collective bargaining agreement, including this Appendix B, then the Company's Jury Duty policy shall prevail.`},
+      {label:"12-Hour Employees", text:`<ul>
+<li>(a) An employee scheduled for day court and working the day shift will be required to report to work if four or more hours of the scheduled shift remain when the court releases them.</li>
+<li>(b) An employee scheduled for night court and working the night shift will be required to report to work if four or more hours of the scheduled shift remain when the court releases them.</li>
+<li>(c) An employee working the day shift and scheduled for night court will be released from work in time to make their court appointment. If released from service before 11:00 pm they will be required to report for their following dayshift. If released after 11:00 pm, they will not be required to work the following day shift.</li>
+<li>(d) An employee scheduled for the night shift and who has received a notice to report for jury service the next day will not be required to work that night and will receive Jury Duty pay for the missed shift.</li>
+<li>(e) An employee scheduled to work a 12-hour shift that begins at the same time they must contact the Jury Information Line and does not need to report for jury duty, will arrive at work as reasonable as possible and will be paid for such time missed on shift.</li>
+<li>(f) When an employee is relieved of Jury Duty with 8 or more hours before the start of their normally scheduled 12-hour work shift, he/she should report to work at the normal scheduled time.</li>
+<li>(g) When an employee is relieved of Jury Duty with less than 8 hours before the start of their normally scheduled 12-hour work shift, the employee will not be required to work that scheduled 12-hour work shift.</li>
+<li>(h) Employees must give notification as soon as possible when required to serve Jury Duty and such service will cause him/her to miss scheduled work time. Notification will be required on a day-to-day basis.</li>
+</ul>`},
+      {label:"8-Hour Day Employees", text:`Employees working days are not required to report back for work if dismissed from court duty at or after 12:00 noon. Employees dismissed before 12:00 noon are required to report for work and complete the workday.<br><br>If employees working the day shift are not scheduled to report for court duty until 1:00 p.m. or later they will report for work at their regular starting hour and will be excused from work in ample time to go home to change clothes, eat lunch and report to the proper court on time.<br><br>All employees must provide official court documentation (summons, attendance record, etc.) acceptable to Management.`}
+    ]
+  }
+];
+
+// ── Render ──
+const container = document.getElementById('articlesContainer');
+
+function buildCards(query){
+  container.innerHTML='';
+  const q = query.trim().toLowerCase();
+  let matchCount = 0;
+
+  articles.forEach(art=>{
+    const artTitleMatch = q && (art.title.toLowerCase().includes(q) || art.badge.toLowerCase().includes(q) || art.keywords.some(k=>k.includes(q)));
+    const matchingSections = art.sections.filter(s=>{
+      if(!q) return true;
+      return s.label.toLowerCase().includes(q) || stripHTML(s.text).toLowerCase().includes(q);
+    });
+
+    if(q && !artTitleMatch && matchingSections.length===0) return;
+
+    matchCount += q ? matchingSections.length || 1 : 0;
+
+    const card = document.createElement('div');
+    card.className = 'article-card' + (q && matchingSections.length>0 ? ' has-match':'');
+
+    const hdr = document.createElement('button');
+    hdr.className = 'article-header';
+    hdr.innerHTML = `<span class="article-badge">${art.badge}</span><span class="article-title">${art.title}</span><span class="chevron" id="chev-${art.id}">▼</span>`;
+
+    const body = document.createElement('div');
+    body.className = 'article-body' + (q ? ' open':'');
+    body.id = 'body-'+art.id;
+
+    const sectionsToShow = q ? (matchingSections.length>0 ? matchingSections : art.sections) : art.sections;
+
+    sectionsToShow.forEach(s=>{
+      const blk = document.createElement('div');
+      blk.className = 'section-block';
+      blk.innerHTML = `<div class="section-label">${s.label}</div><div class="section-text">${q ? highlight(s.text,q) : s.text}</div>`;
+      body.appendChild(blk);
+    });
+
+    hdr.addEventListener('click',()=>{
+      body.classList.toggle('open');
+      document.getElementById('chev-'+art.id).classList.toggle('open', body.classList.contains('open'));
+    });
+
+    if(q){
+      document.getElementById && setTimeout(()=>{
+        const chev = document.getElementById('chev-'+art.id);
+        if(chev) chev.classList.add('open');
+      },10);
+    }
+
+    card.appendChild(hdr);
+    card.appendChild(body);
+    container.appendChild(card);
+  });
+
+  const noRes = document.getElementById('noResults');
+  noRes.style.display = (q && container.children.length===0) ? 'block':'none';
+
+  const rc = document.getElementById('resultCount');
+  if(q) rc.textContent = container.children.length + ' article(s) matching "'+query+'"';
+  else rc.textContent='';
+}
+
+function stripHTML(h){return h.replace(/<[^>]*>/g,'')}
+
+function highlight(text, q){
+  if(!q) return text;
+  const regex = new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+  return text.replace(regex,'<mark>$1</mark>');
+}
+
+let searchTimer;
+document.getElementById('searchInput').addEventListener('input',e=>{
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(()=>{
+    document.querySelectorAll('.topic-btn').forEach(b=>b.classList.remove('active'));
+    buildCards(e.target.value);
+  },220);
+});
+
+function topicSearch(term){
+  document.getElementById('searchInput').value = term;
+  document.querySelectorAll('.topic-btn').forEach(b=>{
+    b.classList.toggle('active', b.textContent.toLowerCase().includes(term.toLowerCase())||term.toLowerCase().includes(b.textContent.toLowerCase()));
+  });
+  buildCards(term);
+}
+
+buildCards('');
+</script>
+</body>
+</html>
